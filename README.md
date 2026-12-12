@@ -1,5 +1,9 @@
 # Laravel Go Carve
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-carve?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-carve/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-carve/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-carve/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-carve?style=flat-square)](LICENSE.md)
+
 [Carve](https://markup-carve.github.io/carve/) markup for [Laravel for Go](https://go.laravel.com): named render profiles, a validation rule (preset, strict, lint, max length), a plain-text excerpt and template functions.
 
 Go take on [markup-carve/laravel-carve](https://github.com/markup-carve/laravel-carve), built on [markup-carve/carve-go](https://github.com/markup-carve/carve-go) (the engine runs as WebAssembly through wazero, no cgo).
